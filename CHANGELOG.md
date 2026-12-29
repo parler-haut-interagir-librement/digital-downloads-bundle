@@ -6,6 +6,13 @@ All notable changes to `phil/digital-downloads-bundle` will be documented in thi
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.1-alpha - 2026-12-29
+
+### Security
+
+- Refuses `phil/commerce-bundle` before 0.8: on MySQL and MariaDB, those versions took two orders whose numbers differ by
+  case for one. Run its migration on MySQL and MariaDB.
+
 ## 0.2.0-alpha - 2026-12-26
 
 ### Security
